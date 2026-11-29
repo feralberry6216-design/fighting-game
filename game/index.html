@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Clash — Ember vs Tide</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <h1>Cinder Clash <span>— Ember vs Tide</span></h1>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="buttons">
+      <button id="startBtn" type="button">START FIGHT</button>
+      <button id="rematchBtn" type="button" style="display:none">REMATCH</button>
+      <button id="resumeBtn" type="button" style="display:none">RESUME</button>
+    </div>
+  </div>
+  <p id="hint">Two players, one keyboard.</p>
+  <p id="status">Loading…</p>
+  <p class="controls">
+    <strong>P1 Ember:</strong> A/D move · W jump · S block · F light · G heavy (hold S for sweep,
+    foe airborne for uppercut) · V special (50 meter) · double-tap A/D to dash<br>
+    <strong>P2 Tide:</strong> ←/→ move · ↑ jump · ↓ block · , light · . heavy · / special ·
+    double-tap ←/→ to dash<br>
+    <strong>Both:</strong> R restart · P pause · M mute — best of 3 rounds, 60 seconds each.
+  </p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

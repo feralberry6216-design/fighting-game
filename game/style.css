@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #140a1a;
+  color: #f2e8e8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-align: center;
+}
+main { max-width: 1320px; margin: 0 auto; padding: 12px 16px 32px; }
+h1 { margin: 6px 0 10px; font-size: 28px; letter-spacing: 2px; color: #ffb347; }
+h1 span { color: #7fe3d0; font-size: 20px; letter-spacing: 1px; }
+#stage { position: relative; width: 1280px; max-width: 100%; margin: 0 auto; }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1b1030;
+  border: 3px solid #4a2c3a;
+  border-radius: 8px;
+}
+#buttons { margin-top: 10px; }
+button {
+  font: bold 20px system-ui, sans-serif;
+  letter-spacing: 2px;
+  color: #1c1020;
+  background: linear-gradient(180deg, #ffd23f, #ff8c1a);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 34px;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.1); }
+#hint { font-size: 15px; color: #ffd23f; margin: 10px 0 4px; min-height: 20px; }
+#status { font-size: 14px; color: #b9a8c9; margin: 4px 0 10px; min-height: 18px; }
+.controls { font-size: 14px; line-height: 1.7; color: #d8c8d8; }
